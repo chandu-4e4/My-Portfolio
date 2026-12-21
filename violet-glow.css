@@ -25,3 +25,17 @@ body.night {--night:#080711;--shade:#120d25;--ink:#f2efff;--muted:#c5b8db;--acce
 /* Keep every scene legible with animation off as well. */
 .night .story-scene:not(.hero){background:radial-gradient(ellipse at 70% 28%,var(--shade),var(--night) 76%);color:var(--ink)}
 .night .scene-intro a,.night .film-card a,.night .resume-list small,.night .badge-c small,.night .tags li,.night .certs a{color:var(--muted)}
+
+/* Mobile portrait: fade only the bottom of the suit, not the face or name. */
+@media (max-width:740px), (pointer:coarse) and (max-aspect-ratio:3/4) {
+ .night .hero .portrait{display:flex;align-items:flex-end;justify-content:center}
+ .night .hero .portrait img{
+  width:min(100%,calc(var(--stage-height,100svh) * .55));
+  height:auto;
+  max-height:100%;
+  object-fit:contain;
+  object-position:center bottom;
+  -webkit-mask-image:linear-gradient(to bottom,#000 0 55%,rgba(0,0,0,.86) 69%,rgba(0,0,0,.42) 83%,transparent 98%);
+  mask-image:linear-gradient(to bottom,#000 0 55%,rgba(0,0,0,.86) 69%,rgba(0,0,0,.42) 83%,transparent 98%);
+ }
+}
