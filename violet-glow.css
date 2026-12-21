@@ -1,0 +1,27 @@
+body.night {--night:#080711;--shade:#120d25;--ink:#f2efff;--muted:#c5b8db;--accent:#ad89ff;--line:#ab89ff4a;background:var(--night);color:var(--ink)}
+.night .site-head{background:var(--night);color:var(--ink)}
+.night .site-head .brand,.night .site-head nav a,.night .site-head .brand b{color:var(--ink)}
+.night .site-head .shell{border-color:var(--line)}
+.night .story-stage,.night .story-track,.night .hero,.story-on .night .story-stage,.story-on .night .story-scene.hero{background:var(--night)}
+.night .hero::after,.night .hero-grid{display:none}
+.night .hero-wrap{isolation:isolate}
+.night .ambience{position:absolute;left:50%;top:0;transform:translateX(-50%);width:100vw;height:100%;z-index:-4;pointer-events:none;overflow:hidden}
+.night .ambience svg{width:100%;height:100%;display:block;animation:bg-drift 18s ease-in-out infinite alternate}
+@keyframes bg-drift{from{transform:scale(1.02) translate3d(-1%,0,0)}to{transform:scale(1.06) translate3d(1%,.5%,0)}}
+.night .hero-letters{color:#ede3ff;text-shadow:0 8px 35px var(--line)}
+.night .hero-letters span{background:linear-gradient(173deg,#f7f0ff 4%,#d6c9eb 31%,#ad98cb 51%,#625476 85%,#9e88b6);background-clip:text;color:transparent;-webkit-text-stroke:.5px #d7c8f09c}
+.night .hero-top,.night .hero-top span:nth-child(2),.night .identity small,.night .focus-tags,.night .story-ui{color:var(--muted)}
+.night .identity h2{color:var(--ink);text-shadow:0 2px 28px #080611a8}
+.night .portrait img{filter:drop-shadow(0 5px 23px var(--line))}
+.night .focus-tags i,.night .site-head .brand b{color:var(--accent);filter:none}
+.night .story-meter{background:var(--line)}.night .story-meter i{background:var(--accent);box-shadow:none}
+.story-on .night .story-scene:not(.hero),.night .closing{background:radial-gradient(ellipse at 70% 28%,var(--shade),var(--night) 76%);color:var(--ink)}
+.night .scene-intro h2,.night .film-card h3,.night .group-head h2,.night .closing h2,.night .badge-c h3,.night .resume-list a,.night .links a{color:var(--ink)}
+.night .scene-intro .lead,.night .intro-path,.night .group-head p,.night .film-card .short,.night .badge-c p,.night .film-kicker,.night .scene-kicker,.night .further summary{color:var(--muted)}
+.night .links a,.night .resume-list a,.night .badge-c{background:#ffffff0c;border-color:var(--line);box-shadow:none}
+@media(max-width:740px){.night .ambience svg{width:165%;margin-left:-29%}}
+@media(prefers-reduced-motion:reduce){.night .ambience svg{animation:none}}
+
+/* Keep every scene legible with animation off as well. */
+.night .story-scene:not(.hero){background:radial-gradient(ellipse at 70% 28%,var(--shade),var(--night) 76%);color:var(--ink)}
+.night .scene-intro a,.night .film-card a,.night .resume-list small,.night .badge-c small,.night .tags li,.night .certs a{color:var(--muted)}
